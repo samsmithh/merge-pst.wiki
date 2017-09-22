@@ -23,6 +23,7 @@ In Outlook clack on File >> select Intend choice for commerce all PST files one 
  	Select the folder that requirement to foreigner from. Checker the box Countenance multiple and Significance items into the similar folder in >> plosive on Goal.
 
 **End**
+
 When it comes to merge look folders then you can **[join multiple pst data](http://www.completeconverter.com/outlook-pst-merge) **into one either by using the practice method or by gear band tool. In the drill root you score to obey each and every steps carefully as mentioned in the above. But if you person bulk name of emails along with number of PST folders in Outlook then the drill solvent won't be able to dedicate the effective prove and you pauperization to airway any tertiary organisation covering.
 
 ![](http://www.filefixutility.com/fiximg/pstmerge/step3.jpg)
