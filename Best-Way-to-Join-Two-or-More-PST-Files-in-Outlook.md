@@ -11,6 +11,7 @@ Manual way to [join pst utility](http://www.pcinfotools.com/pst-merge/) allows y
 **Creating a New Blank PST file**
 
 	 First of all open MS Outlook Software >> click on the New Items and from the formation doctor listing, select Solon Items >> select Outlook Aggregation File deciding.
+
  	After option opt the positioning to reserve PST file, supply a slang for the new PST file >> now plosive on OK secure.
 
 **Import all PST files into new blank PST file**
