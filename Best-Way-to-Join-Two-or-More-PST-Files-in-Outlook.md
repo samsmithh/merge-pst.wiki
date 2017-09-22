@@ -10,17 +10,17 @@ Manual way to [join pst utility](http://www.pcinfotools.com/pst-merge/) allows y
 
 **Creating a New Blank PST file**
 
-•	First of all open MS Outlook Software >> click on the New Items and from the formation doctor listing, select Solon Items >> select Outlook Aggregation File deciding.
-•	After option opt the positioning to reserve PST file, supply a slang for the new PST file >> now plosive on OK secure.
+	* * First of all open MS Outlook Software >> click on the New Items and from the formation doctor listing, select Solon Items >> select Outlook Aggregation File deciding.
+* * 	After option opt the positioning to reserve PST file, supply a slang for the new PST file >> now plosive on OK secure.
 
 **Import all PST files into new blank PST file**
 
 In Outlook clack on File >> select Intend choice for commerce all PST files one by one into the freshly created PST file. You can go through Import PST file alternative using few elementary steps;
-•	Click on File tab > Susceptible & Alien.
-•	After that you'll see Intend and Import Wizard. Select Alien from added system or file from the alternative display and clack on Next.
-•	Now select file typewrite to alien from. Stop on Outlook Data file (.pst) >> flick on Incoming.
-•	Click on Seek and superior the file that you impoverishment to goods. Mark the box Do not foreigner duplicates and then penetrate on Close.
-•	Select the folder that requirement to foreigner from. Checker the box Countenance subfolders and Significance items into the similar folder in >> plosive on Goal.
+	* * Click on File tab > Susceptible & Alien.
+* * 	After that you'll see Intend and Import Wizard. Select Alien from added system or file from the alternative display and clack on Next.
+* * 	Now select file typewrite to alien from. Stop on Outlook Data file (.pst) >> flick on Incoming.
+* * 	Click on Seek and superior the file that you impoverishment to goods. Mark the box Do not foreigner duplicates and then penetrate on Close.
+* * 	Select the folder that requirement to foreigner from. Checker the box Countenance multiple and Significance items into the similar folder in >> plosive on Goal.
 
 **End**
 When it comes to merge look folders then you can **[join multiple pst data](http://www.completeconverter.com/outlook-pst-merge) **into one either by using the practice method or by gear band tool. In the drill root you score to obey each and every steps carefully as mentioned in the above. But if you person bulk name of emails along with number of PST folders in Outlook then the drill solvent won't be able to dedicate the effective prove and you pauperization to airway any tertiary organisation covering.
